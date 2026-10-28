@@ -2,7 +2,7 @@ import weddingImg from '../assets/featured-wedding.jpg'
 import heroImg from '../assets/wedding-photo-blur.jpeg'
 import PricingSection from '../components/PricingSection.jsx'
 import TMphoto from '../assets/TM.jpeg'
-import weddingVideo from '../assets/weddingVideo.mp4'
+// import weddingVideo from '../assets/weddingVideo.mp4'
 import watkinsVideo from '../assets/watkinsVideo.mp4'
 import BWedding from '../assets/BWedding.jpeg'
 import InquirySection from '../components/InquirySection.js'
@@ -131,31 +131,36 @@ function Weddings() {
     <div className="mt-16 space-y-20">
 
       {/* FILM 1 */}
-      <div>
-        <div className="mb-5 flex items-center justify-between gap-4 flex-wrap">
-          <div>
-            <p className="text-xs uppercase tracking-[0.3em] text-neutral-500">
-              Kairos Collective Original
-            </p>
+      
+{/* FILM 1 */}
+<div>
+  <div className="mb-5 flex flex-wrap items-center justify-between gap-4">
+    <div>
+      <p className="text-xs uppercase tracking-[0.3em] text-neutral-500">
+        Kairos Collective Original
+      </p>
 
-            <h3 className="mt-2 font-serif text-3xl">
-              Wedding Teaser Film
-            </h3>
-          </div>
-        </div>
+      <h3 className="mt-2 font-serif text-3xl">
+        Wedding Highlight Film
+      </h3>
+    </div>
+  </div>
 
-        <div className="overflow-hidden rounded-[2rem] shadow-[0_30px_100px_rgba(0,0,0,0.18)]">
-          <video
-            className="aspect-video w-full object-cover"
-            src={weddingVideo}
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="auto"
-          />
-        </div>
-      </div>
+  <div className="overflow-hidden rounded-[2rem] bg-neutral-950 shadow-[0_30px_100px_rgba(0,0,0,0.18)]">
+    <div className="aspect-video w-full">
+      <iframe
+        src="https://www.youtube.com/embed/entt_YYHcUM"
+        title="Kairos Collective Wedding Highlight Film"
+        className="h-full w-full border-0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerPolicy="strict-origin-when-cross-origin"
+        allowFullScreen
+        loading="lazy"
+      />
+    </div>
+  </div>
+</div>
+
 
       {/* FILM 2 */}
       <div>
