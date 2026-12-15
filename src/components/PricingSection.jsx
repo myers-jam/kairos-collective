@@ -266,7 +266,7 @@ function PricingSection() {
               }`}
             >
               <div>
-                <div className="flex items-start justify-between gap-4">
+                <div className="flex flex-wrap items-start justify-between gap-4">
                   <div>
                     <h3
                       className={`font-serif text-3xl tracking-[-0.04em] ${
