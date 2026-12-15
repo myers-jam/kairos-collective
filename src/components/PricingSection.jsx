@@ -1,46 +1,48 @@
 const packages = [
   {
     name: 'Essential Collection',
-    price: '$2,800',
+    price: '$1,500',
     description:
-      'A refined experience for couples who want the most meaningful moments of their day captured beautifully and intentionally.',
+      'A thoughtfully crafted wedding film that captures the meaningful moments, emotions, and atmosphere of your wedding day.',
     features: [
-      '2 Videographers',
-      'Professional audio coverage',
-      'Coverage of key moments throughout the wedding day',
-      'Cinematic highlight film (3–5 minutes)',
+      '1 Videographer',
+      'Up to 8 hours of wedding day coverage',
+      'Professional audio for vows and speeches',
+      '5 minute cinematic highlight film',
+      'Social media teaser reel',
       'Online delivery',
     ],
     featured: false,
   },
   {
     name: 'Signature Collection',
-    price: '$3,800',
+    price: '$2,500',
     description:
-      'The full cinematic wedding experience with deeper storytelling, more coverage, and a polished film focused approach.',
+      'A complete cinematic experience with expanded coverage and multiple perspectives to tell your wedding story.',
     features: [
       '2 Videographers',
+      'Full wedding day coverage',
       'Professional audio coverage',
       'Drone footage (weather & location permitting)',
-      'Full wedding day coverage',
-      'Cinematic highlight film (5–8 minutes)',
+      '7 minute cinematic highlight film',
+      'Multiple camera angles for ceremony & reception',
       'Social media teaser reel',
-      'Multiple camera angles for ceremony & reception events',
       'Online delivery',
     ],
     featured: true,
   },
   {
     name: 'Legacy Collection',
-    price: '$5,200',
+    price: '$3,500',
     description:
-      'A luxury experience designed to preserve the wedding day in the most complete and timeless way possible.',
+      'Our most comprehensive collection, preserving your wedding day through a cinematic film and complete recordings of your most meaningful moments.',
     features: [
       '2 Videographers',
+      'Full wedding day coverage',
       'Professional audio coverage',
       'Drone footage (weather & location permitting)',
-      'Full wedding day coverage',
-      'Cinematic wedding film (8–12 minutes)',
+      '10 minute cinematic wedding film',
+      'Multiple camera angles for ceremony & reception',
       'Full ceremony film',
       'Full speeches and toasts film',
       'Social media teaser reel',
@@ -58,16 +60,17 @@ function PricingSection() {
         {/* Standard Collections */}
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-[0.68rem] font-medium uppercase tracking-[0.32em] text-neutral-500">
-            Wedding films
+            Wedding Film Collections
           </p>
 
           <h2 className="mt-5 font-serif text-4xl tracking-[-0.04em] text-neutral-950 sm:text-5xl">
-            Wedding collections
+            Your story, beautifully preserved.
           </h2>
 
           <p className="mt-5 text-base leading-8 text-neutral-600 sm:text-lg">
-            Every collection includes two videographers, professional audio and
-            online delivery. Compare coverage and film lengths below.
+            Thoughtfully crafted wedding films that preserve the emotion,
+            atmosphere, and meaningful moments of your wedding day. Explore our
+            collections to find the experience that feels right for you.
           </p>
         </div>
 
@@ -82,27 +85,26 @@ function PricingSection() {
               }`}
             >
               <div>
-                <div className="flex flex-wrap items-start justify-between gap-4">
-                  <div>
-                    <h3
-                      className={`font-serif text-3xl tracking-[-0.04em] ${
-                        pkg.featured ? 'text-white' : 'text-neutral-950'
-                      }`}
-                    >
-                      {pkg.name}
-                    </h3>
-
-                    <p className="mt-5 font-serif text-5xl tracking-[-0.05em]">
-                      {pkg.price}
-                    </p>
-                  </div>
-
-                  {pkg.featured ? (
-                    <span className="shrink-0 rounded-full border border-white/15 bg-white/[0.08] px-3 py-1 text-[0.65rem] font-medium uppercase tracking-[0.24em] text-white/80">
-                      Most Popular
+                <div
+                  className={
+                    pkg.featured ? 'mb-4' : 'hidden lg:mb-4 lg:block lg:h-7'
+                  }
+                >
+                  {pkg.featured && (
+                    <span className="inline-flex h-7 items-center rounded-full border border-[#d4af67]/25 bg-[#d4af67]/10 px-3 text-[0.65rem] uppercase tracking-[0.2em] text-[#e4c781]">
+                      Recommended
                     </span>
-                  ) : null}
+                  )}
                 </div>
+                <h3 className="font-serif text-3xl tracking-[-0.04em]">
+                  {pkg.name}
+                </h3>
+                <p className="mt-6 text-[0.65rem] uppercase tracking-[0.25em] opacity-75">
+                  Starting at
+                </p>
+                <p className="mt-2 font-serif text-5xl tracking-[-0.05em]">
+                  {pkg.price}
+                </p>
 
                 <p
                   className={`mt-6 max-w-sm text-sm leading-7 ${
@@ -112,8 +114,11 @@ function PricingSection() {
                   {pkg.description}
                 </p>
 
+                <h4 className="mt-8 border-t border-current/15 pt-8 text-[0.65rem] uppercase tracking-[0.24em] opacity-75">
+                  What’s included
+                </h4>
                 <ul
-                  className={`mt-8 space-y-4 text-sm leading-7 ${
+                  className={`mt-5 space-y-4 text-sm leading-7 ${
                     pkg.featured ? 'text-white/85' : 'text-neutral-700'
                   }`}
                 >
@@ -121,7 +126,7 @@ function PricingSection() {
                     <li key={feature} className="flex items-start gap-3">
                       <span
                         className={`mt-2 h-1.5 w-1.5 shrink-0 rounded-full ${
-                          pkg.featured ? 'bg-white/75' : 'bg-neutral-400'
+                          pkg.featured ? 'bg-[#d4af67]' : 'bg-neutral-400'
                         }`}
                       />
 
@@ -140,7 +145,7 @@ function PricingSection() {
                       : 'border border-neutral-300 bg-transparent text-neutral-900 hover:border-neutral-950 hover:bg-neutral-950 hover:text-white'
                   }`}
                 >
-                  Check Availability
+                  Inquire Now
                 </a>
               </div>
             </article>
