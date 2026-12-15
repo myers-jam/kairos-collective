@@ -16,6 +16,7 @@ import band from './assets/BandPort.jpeg'
 import bride from './assets/FaithBride.jpeg'
 import interview from './assets/Alice.jpeg'
 import canyon from './assets/portfolio-canyon.jpg'
+import portrait from './assets/jonathan.webp'
 import reel from './assets/websiteVideo.mp4'
 
 const work = [
@@ -222,7 +223,13 @@ export default function App() {
           </div>
         </section>
         <section id="about" className="blockArea aboutStudio">
-          <img src={canyon} alt="The West Texas landscape" loading="lazy" />
+          <img
+            src={portrait}
+            alt="Jonathan Myers, photographer and filmmaker at Kairos Collective"
+            width="1792"
+            height="1792"
+            loading="lazy"
+          />
           <div>
             <p className="tag">Behind the camera</p>
             <h2>
