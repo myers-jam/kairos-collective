@@ -319,7 +319,8 @@ details a {
   gap: 7vw;
 }
 .aboutStudio img {
-  width: 100%;
+  width: min(72%, 420px);
+  justify-self: center;
   height: auto;
   object-fit: cover;
 }
